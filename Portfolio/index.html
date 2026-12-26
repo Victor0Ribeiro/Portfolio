@@ -4,17 +4,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Victor Ribeiro | Desenvolvedor Front-end</title>
+  <title>Victor Ribeiro | Desenvolvedor Full Stack Júnior</title>
   <meta name="description"
-    content="Portfólio de Victor Ribeiro, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor front-end em formação. Projetos com React, TypeScript e JavaScript." />
+    content="Portfólio de Victor Ribeiro, estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor full stack júnior. Projetos com TypeScript, Node.js, React e PostgreSQL." />
   <meta name="theme-color" content="#0c0a12" />
   <meta name="color-scheme" content="dark" />
 
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
-  <meta property="og:title" content="Victor Ribeiro | Desenvolvedor Front-end" />
+  <meta property="og:title" content="Victor Ribeiro | Desenvolvedor Full Stack Júnior" />
   <meta property="og:description"
-    content="Estudante de ADS e desenvolvedor front-end em formação. Veja meus projetos com React, TypeScript e JavaScript." />
+    content="Estudante de ADS e desenvolvedor full stack júnior. Veja meus projetos com TypeScript, Node.js, React e PostgreSQL." />
   <meta property="og:url" content="https://portfolio-ten-navy-98.vercel.app/" />
   <meta property="og:image" content="https://portfolio-ten-navy-98.vercel.app/img/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -57,11 +57,11 @@
       <div class="hero-text">
         <p class="status"><span class="status-dot" aria-hidden="true"></span>Em busca de oportunidade em desenvolvimento</p>
         <h1>Victor Ribeiro</h1>
-        <p class="hero-role">Desenvolvedor front-end em formação</p>
+        <p class="hero-role">Desenvolvedor Full Stack Júnior</p>
         <p class="hero-lead">
-          Estudante de Análise e Desenvolvimento de Sistemas. Crio aplicações web com
-          <strong>React</strong>, <strong>TypeScript</strong> e <strong>JavaScript</strong>, de um app
-          de doações com chat em tempo real a um jogo que roda direto no navegador.
+          Crio aplicações web com <strong>TypeScript</strong>, <strong>Node.js</strong>,
+          <strong>React</strong> e <strong>PostgreSQL</strong>. Meu maior projeto é um MRP que acompanha a produção
+          do pedido do cliente até a expedição.
         </p>
         <div class="actions">
           <a href="#projetos" class="btn btn-primary">Ver projetos</a>
@@ -105,8 +105,8 @@
             <strong>formação em C# de 600 horas</strong>.
           </p>
           <p>
-            Meu objetivo agora é conseguir uma <strong>oportunidade em desenvolvimento</strong> e crescer até
-            me tornar um programador full-stack.
+            Meu objetivo agora é conseguir uma <strong>oportunidade em desenvolvimento</strong> e continuar crescendo como
+            desenvolvedor full stack.
           </p>
         </div>
 
@@ -171,6 +171,7 @@
               <li>Express</li>
               <li>Axios</li>
               <li>Supabase</li>
+              <li>PostgreSQL</li>
               <li>SQL Server</li>
             </ul>
           </div>
@@ -193,10 +194,39 @@
       <header class="section-head reveal">
         <p class="eyebrow">02 · Projetos</p>
         <h2>O que eu já construí</h2>
-        <p class="section-sub">Todos estão no ar e com o código aberto no GitHub.</p>
+        <p class="section-sub">Projetos para você testar ou ler o código.</p>
       </header>
 
       <div class="projects">
+        <!-- MRP -->
+        <article class="project project-featured reveal">
+          <div class="project-cover">
+            <img src="img/mrp.webp" width="1036" height="818" style="position: absolute; inset: 0; object-position: left top" loading="lazy"
+              alt="Painel da produção do MRP, com ordens abertas, carga por setor e últimos apontamentos" />
+          </div>
+          <div class="project-body">
+            <p class="project-tag">Destaque · Full stack</p>
+            <h3>MRP de chão de fábrica</h3>
+            <p>
+              Sistema que acompanha a fábrica <strong>do pedido do cliente até a expedição</strong>: ordens de
+              produção, estoque, compras, apontamento por QR Code no celular e manutenção. Nasceu da minha vivência
+              em PPCP e logística, tem mais de 200 testes automatizados e usou IA como apoio no desenvolvimento.
+            </p>
+            <ul class="stack" aria-label="Tecnologias">
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>React</li>
+              <li>PostgreSQL</li>
+              <li>Vitest</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://github.com/Victor0Ribeiro/Painel-de-Controle-de-Produ--o" class="btn btn-primary btn-sm"
+                target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </div>
+        </article>
+
         <!-- DeZapegA -->
         <article class="project project-featured reveal">
           <div class="project-cover cover-dezapega">
@@ -206,7 +236,7 @@
             </div>
           </div>
           <div class="project-body">
-            <p class="project-tag">Destaque · PWA mobile</p>
+            <p class="project-tag">PWA mobile</p>
             <h3>DeZapegA</h3>
             <p>
               Aplicativo de <strong>doações e eventos comunitários</strong>. As pessoas publicam itens para doar,
@@ -223,8 +253,6 @@
             <div class="project-links">
               <a href="https://dezapega.vercel.app" class="btn btn-primary btn-sm" target="_blank" rel="noopener">Abrir
                 app</a>
-              <a href="https://github.com/Victor0Ribeiro/dezapega-mobile" class="btn btn-ghost btn-sm" target="_blank"
-                rel="noopener">Código</a>
             </div>
           </div>
         </article>
@@ -323,16 +351,11 @@
 
       <div class="upcoming reveal">
         <h3>Em breve por aqui</h3>
-        <p>Dois projetos feitos em equipe na faculdade, que vou publicar com mais detalhes:</p>
+        <p>Projeto feito em equipe na faculdade, que vou publicar com mais detalhes:</p>
         <ul class="upcoming-list">
           <li>
             <strong>Sistema de chamados</strong>
             <span>Criação, edição, acompanhamento, mudança de status e avaliação de chamados da faculdade.</span>
-          </li>
-          <li>
-            <strong>MRP · Planejamento de materiais</strong>
-            <span>Cadastro de produtos, matérias-primas e fornecedores, consumo de itens, agendamento de pedidos e o
-              conceito IRA (Identificação, Rastreabilidade e Acurácia), inspirado no PPCP real em que trabalho.</span>
           </li>
         </ul>
       </div>

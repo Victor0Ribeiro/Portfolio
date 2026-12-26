@@ -915,6 +915,7 @@ body::before {
   }
 
   .project-featured .project-cover {
+    flex: none;
     min-height: 340px;
     border-right: 0;
     border-bottom: 1px solid var(--line);

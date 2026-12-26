@@ -1,7 +1,7 @@
 # Portfólio · Victor Ribeiro
 
 Portfólio pessoal de Victor Ribeiro, estudante de Análise e Desenvolvimento de Sistemas (FSG) e desenvolvedor
-front-end em formação.
+full stack júnior.
 
 **No ar:** <https://portfolio-ten-navy-98.vercel.app>
 
